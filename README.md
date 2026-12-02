@@ -1,6 +1,6 @@
 # ex_mem
 
-[![CI](https://github.com/NithishKannanM/ex_mem/actions/workflows/ci.yml/badge.svg)](https://github.com/NithishKannanM/ex_mem/actions/workflows/ci.yml)
+[![CI](https://github.com/NithishKannanM/ex_mem/workflows/CI/badge.svg)](https://github.com/NithishKannanM/ex_mem/actions/workflows/ci.yml)
 
 External long-term memory for LLMs: extract facts from conversation, resolve conflicts cheaply, retrieve with decay-aware ranking.
 
